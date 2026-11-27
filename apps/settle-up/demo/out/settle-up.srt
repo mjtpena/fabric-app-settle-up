@@ -1,0 +1,91 @@
+1
+00:00:03,201 --> 00:00:07,313
+After the December team lunch and offsite taxis, everyone
+
+2
+00:00:07,313 --> 00:00:10,631
+owes everyone a few dollars in two currencies.
+
+3
+00:00:11,642 --> 00:00:16,260
+Settle Up lays the group out on a haberdashery ribbon counter:
+
+4
+00:00:16,260 --> 00:00:20,432
+debtor spools on the left, creditor spools on the right.
+
+5
+00:00:21,236 --> 00:00:24,486
+Right now, eleven pairwise ribbons cross the counter.
+
+6
+00:00:25,296 --> 00:00:29,591
+One click on Untangle runs min-cash-flow simplification, collapsing
+
+7
+00:00:29,591 --> 00:00:32,796
+eleven pairwise debts into five minimal transfers.
+
+8
+00:00:33,596 --> 00:00:36,501
+The Balances lens shows each spool’s paid
+
+9
+00:00:36,501 --> 00:00:39,336
+and owed totals directly on the counter.
+
+10
+00:00:40,150 --> 00:00:43,495
+Switching to By currency highlights the euro receipts
+
+11
+00:00:43,495 --> 00:00:46,020
+converted at the rate locked on the day.
+
+12
+00:00:46,819 --> 00:00:52,431
+Clicking an item in Today focuses that member’s spool and ribbons immediately.
+
+13
+00:00:53,231 --> 00:00:56,814
+Switching View As to Member highlights your own ribbons
+
+14
+00:00:56,814 --> 00:00:59,811
+and states what you owe in one plain sentence.
+
+15
+00:01:00,621 --> 00:01:05,821
+The accessible List view mirrors the exact same transfers and zero-sum balances table.
+
+16
+00:01:06,631 --> 00:01:10,454
+Receipt Spike logs new expenses with equal, shares,
+
+17
+00:01:10,454 --> 00:01:15,551
+percentage, or exact splits using largest-remainder cent allocation.
+
+18
+00:01:16,359 --> 00:01:19,439
+Adding a receipt recomputes every share so the sum of
+
+19
+00:01:19,439 --> 00:01:22,519
+owed amounts equals the base total to the exact cent.
+
+20
+00:01:23,330 --> 00:01:29,340
+In Settle, one click fills any suggested minimal transfer with a payment reference.
+
+21
+00:01:30,145 --> 00:01:35,485
+Recording the payment snips that ribbon and shrinks the spools on the counter.
+
+22
+00:01:36,291 --> 00:01:40,512
+Settle Up keeps shared group expenses transparent, verifiable,
+
+23
+00:01:40,512 --> 00:01:43,371
+and down to the fewest transfers possible.
